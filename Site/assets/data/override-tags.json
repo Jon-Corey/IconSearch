@@ -51,6 +51,7 @@
     "border-left-plus": ["+"],
     "border-right-plus": ["+"],
     "border-top-plus": ["+"],
+    "braces-if": ["{", "}"],
     "braces-off": ["curly", "{", "}"],
     "braces": ["curly", "{", "}"],
     "brackets-angle-off": ["<", ">"],
