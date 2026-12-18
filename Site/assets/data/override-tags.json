@@ -613,6 +613,7 @@
     "temperature-minus": ["-"],
     "temperature-plus": ["+"],
     "terminal-2": [">_"],
+    "terminal-ai": [">"],
     "terminal": [">_"],
     "text-plus": ["+"],
     "tie": ["necktie"],
