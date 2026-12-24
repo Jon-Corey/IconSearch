@@ -24,7 +24,6 @@
     "asterisk": ["*"],
     "at-off": ["@"],
     "at": ["@"],
-    "backspace": ["key", "keyboard"],
     "badge-cc": ["closed", "captions"],
     "badge-hd": ["high", "definition"],
     "badge-tm": ["trademark"],
