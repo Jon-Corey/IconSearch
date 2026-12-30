@@ -625,6 +625,7 @@
     "temperature-plus": ["+"],
     "terminal-2": [">_"],
     "terminal-ai": [">"],
+    "terminal-off": [">_"],
     "terminal": [">_"],
     "text-plus": ["+"],
     "tie": ["necktie"],
